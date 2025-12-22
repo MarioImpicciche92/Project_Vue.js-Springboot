@@ -1,0 +1,14 @@
+services:
+  todo-list-db:
+    image: postgres
+    container_name: todo-list-db
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_DB=todo-list-db
+      - POSTGRES_PASSWORD=todo
+      - POSTGRES_USER=todo
+    volumes:
+      - ./todo-data:/var/lib/postgresql/data
+
+   
