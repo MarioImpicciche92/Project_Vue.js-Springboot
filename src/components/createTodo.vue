@@ -1,11 +1,11 @@
 <template>
     <form @submit.prevent="createTodo()">
         <div class="flex flex-col mb-3">
-            <label for="title" class="font-bold mb-2">Title</label>
+            <label for="title" class="font-bold mb-2">Firstname</label>
             <input type="text" id="title" v-model="todo.title" class="border rounded-sm">
         </div>
         <div class="flex flex-col mb-3">
-            <label for="description" class="font-bold mb-2">Description</label>
+            <label for="description" class="font-bold mb-2">Lastname</label>
             <input type="text" id="description" v-model="todo.description" class="border rounded-sm">
         </div>
         <div class="mb-3">
@@ -20,7 +20,8 @@ import type Todo from '@/models/Todo';
 import { useTodoStore } from '@/stores/todo.store';
 import { reactive } from 'vue';
 
-const todo = reactive<Todo>({
+ const todo = reactive<Todo>({
+    id: "",
     title: '',
     description: '',
     done: false,

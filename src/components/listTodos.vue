@@ -1,7 +1,7 @@
 <template>
     <div>
         <h1 class="text-xl font-bold">Todos</h1>
-        <TodoItem v-for="todo in store.retunTodos" :todo="todo" v-if="store.retunTodos.length > 0"/>
+        <TodoItem v-for="todo in store.retunTodos" :todo="todo" v-if="store.retunTodos.length > 0" :key="todo.id"/>
         <div v-else>Todo list empty</div>
     </div>
 </template>
