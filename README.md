@@ -1,37 +1,29 @@
 # todo-list-front
 
-This template should help get you started developing with Vue 3 in Vite.
+# 📝 Full-Stack Task Management Solution
 
-## Recommended IDE Setup
+A modern web application built with a decoupled architecture, designed for efficient task tracking and reliable data management.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 🚀 Project Overview
+This project is a **full-stack Task Management System** that leverages **Vue.js** for a dynamic, reactive frontend and **Spring Boot** for a robust RESTful API. The application implements a complete **CRUD lifecycle**, allowing users to manage tasks with metadata such as assignee details (First/Last Name) and completion status.
 
-## Recommended Browser Setup
+## 🛠️ Technical Stack
+* **Frontend:** Vue.js 🟢
+* **Backend:** Spring Boot 🍃 (Java)
+* **Database:** PostgreSQL 🐘
+* **Infrastructure:** Docker 🐋
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 🏗️ Key Features & Architecture
+* **Data Persistence:** The system utilizes a **PostgreSQL** relational database managed via **Docker containerization**. This ensures complete service isolation and a "plug-and-play" setup.
+* **RESTful Communication:** Seamless integration between the frontend and the backend API.
+* **Environment Consistency:** Thanks to Docker, the entire infrastructure can be replicated across different systems without configuration conflicts.
 
-## Type Support for `.vue` Imports in TS
+## 📦 Installation & Setup
+To run the project using Docker, navigate to the root directory and run:
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+```bash
+docker-compose up --build
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
